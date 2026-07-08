@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+<<<<<<< HEAD 
 # Restaurant Reservation Management System
 
 A full-stack MERN application for managing restaurant table reservations, supporting both customer bookings and administrative oversight.
