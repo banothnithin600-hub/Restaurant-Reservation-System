@@ -1,4 +1,4 @@
-<<<<<<< HEAD 
+ 
 # Restaurant Reservation Management System
 
 A full-stack MERN application for managing restaurant table reservations, supporting both customer bookings and administrative oversight.
@@ -181,4 +181,3 @@ The same conflict check runs again when an admin updates a reservation's date, t
 - Improved UI/UX styling — current UI is intentionally minimal per assignment scope ("polished UI not required").
 =======
 # Restaurant-Reservation-System
->>>>>>> f02f59b4b375a51b1c088e9ba6da3f344ce8a43b
